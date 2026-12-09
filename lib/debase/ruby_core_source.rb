@@ -10,6 +10,7 @@ module Debase
         # Revision can be found at `revision.h` of ruby sources.
         # Format of this hash:
         # <RUBY_REVISION> => '<sources directory name>', e.g. `61243 => 'ruby-2.5.0-rc1'`
+        '30054fe83a46d4a413cff6267e25360513a45a3f' => 'ruby-4.1.0-preview2',
     }
 
     def self.create_makefile_with_core(hdrs, name)
